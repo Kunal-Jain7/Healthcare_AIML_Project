@@ -1,0 +1,40 @@
+# DATA AND ML
+pandas
+numpy
+scikit-learn
+xgboost
+imbalanced-learn
+joblib
+
+# MLFLOW
+mlflow
+
+# DVC
+dvc
+dvc-s3
+
+# DATABSE
+sqlalchemy
+
+# API
+fastapi
+uvicorn
+pydantic
+
+# MONITORING
+evidently
+
+# NOTEBOOK
+jupyter
+ipykernel
+
+# VISUALIZATION
+matplotlib
+seaborn
+
+# TESTING
+pytest
+httpx
+
+# UTILITIES
+python-dotenv
